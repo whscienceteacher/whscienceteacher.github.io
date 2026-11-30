@@ -2,18 +2,25 @@ html, body {
 	padding: 0;
 	margin: 0;
 	overflow: hidden;
+	height: 100%;
 }
 
 body {
-	min-width: 100%;
-	width: 100%;
-	max-width: 100%;
-	min-height: 100%;
-	height: 100%;
-	max-height: 100%;
-	
 	background: #000000;
 	color: white;
+}
+
+input[type="file"] {
+	color: black;
+}
+
+/* for scaling checkboxes according to the font size */
+.c3-auto-size-checkbox {
+	font-size: 1em;
+	width: 1em;
+	height: 1em;
+	vertical-align: bottom;
+	margin: 0.1em 0.25em;
 }
 
 html, body, canvas {
@@ -33,7 +40,7 @@ canvas, .c3htmlwrap {
 	pointer-events: none;
 }
 
-.c3htmlwrap > * {
+.c3htmlwrap[interactive] > * {
 	pointer-events: auto;
 }
 
